@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page Not Found | LikeNew Cleaning Services</title>
+  <meta name="description" content="The page you're looking for could not be found. Return to LikeNew Cleaning Services homepage.">
+  <meta name="robots" content="noindex, follow">
+  <link rel="canonical" href="https://www.likenewcleaning.co.za/404.html">
+
+  <!-- Favicon -->
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/jpeg" href="assets/images/logo/icon.jpg">
+  <link rel="apple-touch-icon" href="assets/images/logo/icon.jpg">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#0A84FF',
+            secondary: '#2ECC71',
+            light: '#F8F9FA',
+            dark: '#1E293B',
+            accent: '#00C853'
+          },
+          fontFamily: {
+            heading: ['Poppins', 'sans-serif'],
+            body: ['Inter', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+</head>
+<body class="font-body text-dark bg-white">
+
+  <header id="site-header" class="scrolled">
+    <div class="max-w-7xl mx-auto px-5 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <a href="index.html" class="flex items-center gap-3">
+          <img src="assets/images/logo/logo.jpg" alt="LikeNew Cleaning Services Logo" class="h-12 w-12 rounded-full object-cover" loading="eager">
+          <span class="nav-logo-text font-heading font-bold text-lg leading-tight transition-colors">
+            LikeNew<br><span class="text-xs font-medium tracking-widest">CLEANING SERVICES</span>
+          </span>
+        </a>
+        <nav class="hidden lg:flex items-center gap-8" aria-label="Primary">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="about.html" class="nav-link">About</a>
+          <a href="services.html" class="nav-link">Services</a>
+          <a href="gallery.html" class="nav-link">Gallery</a>
+          <a href="contact.html" class="nav-link">Contact</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="min-h-screen flex items-center justify-center pt-32 pb-20 px-5">
+    <div class="text-center max-w-xl mx-auto">
+      <span class="section-tag">Error 404</span>
+      <h1 class="font-heading font-extrabold text-4xl sm:text-6xl mt-5 gradient-text">Page Not Found</h1>
+      <p class="text-slate-500 mt-6 text-lg">Sorry, the page you're looking for doesn't exist or may have moved.</p>
+      <div class="flex flex-wrap justify-center gap-4 mt-10">
+        <a href="index.html" class="btn btn-primary btn-glow">
+          <i class="fa-solid fa-house"></i> Back to Home
+        </a>
+        <a href="contact.html" class="btn btn-outline-dark">
+          <i class="fa-solid fa-envelope"></i> Contact Us
+        </a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="py-8">
+    <div class="max-w-7xl mx-auto px-5 lg:px-8 text-center text-xs text-slate-400">
+      <p>&copy; <span class="current-year">2026</span> LikeNew Cleaning Services. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelectorAll('.current-year').forEach(function (el) {
+      el.textContent = new Date().getFullYear();
+    });
+  </script>
+</body>
+</html>

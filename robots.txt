@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /forms/
+Disallow: /includes/
+Disallow: /uploads/
+
+Sitemap: https://www.likenewcleaning.co.za/sitemap.xml
